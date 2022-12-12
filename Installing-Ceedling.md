@@ -1,6 +1,4 @@
-## Installation of the Ceedling ruby gem
-
-Ceedling for Sublime Text 3+ package requires a working install of the Ceedling ruby gem.
+Ceedling for Sublime Text 3+ package requires Ruby, ceedling ruby gem and working C compiler.
 
 ### Windows
 todo

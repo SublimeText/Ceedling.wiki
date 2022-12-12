@@ -9,7 +9,7 @@ todo
 ### macOS
 
 1. Install `Fix Mac Path` Sublime Text package  
-[`Fix Mac Path`](https://packagecontrol.io/packages/Fix%20Mac%20Path) sets Sublime Text `PATH` to the users shell path. This plugin allows Sublime Text to find non-system binaries on macOS.
+[`Fix Mac Path`](https://packagecontrol.io/packages/Fix%20Mac%20Path) package allows Sublime Text to find non-system binaries on macOS.
 
 1. Install Xcode Command Line tools  
 

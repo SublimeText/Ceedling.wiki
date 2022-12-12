@@ -1,3 +1,9 @@
+These instructions reflect the setup used for testing Ceedling for Sublime Text.
+
+For Linux and macOS the procedure roughly follows the [`rbenv`](https://github.com/rbenv/rbenv#basic-git-checkout) and [ruby-build](https://github.com/rbenv/ruby-build#clone-as-rbenv-plugin-using-git) git install instructions.
+The primary deviation is that rbenv init code is placed in ~/.bash_profile or ~/.zprofile. 
+This change makes the PATH information available to Sublime Text.
+
 ### Debian/Ubuntu Linux
 `rbenv` packages for Debian and Ubuntu are out-of-date. Recommended install is using `git`
 

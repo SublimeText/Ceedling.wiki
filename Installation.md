@@ -3,7 +3,11 @@
 Ceedling for Sublime Text 3+ package requires a working install of the Ceedling ruby gem.
 
 ### Windows
+todo
+
 ### Linux
+todo
+
 ### macOS
 
 1. Install `Fix Mac Path` Sublime Text package  

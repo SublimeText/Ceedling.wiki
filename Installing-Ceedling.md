@@ -1,35 +1,53 @@
-Ceedling for Sublime Text 3+ package requires Ruby, ceedling ruby gem and working C compiler.
-
-### Windows
-todo
-
 ### Linux
-todo
+`rbenv` packages for debin and ubuntu are out-of-date. Recommended install is using `git`
 
-### macOS
+1. Install Ruby Build depends
+	
+	```sh
+	sudo apt-get install autoconf bison patch build-essential rustc libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libgmp-dev libncurses5-dev libffi-dev libgdbm6 libgdbm-dev libdb-dev uuid-dev
+	```
+
+1. Install `rbenv` and `ruby-build` 
+
+	```sh
+	git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+	git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build 
+	 ```
+
+1. Run  
+
+	```sh
+	rbenv init
+	```
+
+Place the suggested command in `.bash_profile` or `.zprofile`.\
+This is required to use `rbenv` for non-interactive sessions.
+
+### macOS Install 
 
 1. Install `Fix Mac Path` Sublime Text package  
-[`Fix Mac Path`](https://packagecontrol.io/packages/Fix%20Mac%20Path) package allows Sublime Text to find non-system binaries on macOS.
+[`Fix Mac Path`](https://packagecontrol.io/packages/Fix%20Mac%20Path) sets Sublime Text `PATH` to the users shell path. This plugin allows Sublime Text to find non-system binaries on macOS.
 
 1. Install Xcode Command Line tools  
 
 	Open `terminal` from `Applications > Utilities` 
 	
-	```zsh
+	```sh
 	xcode-select --install
 	```
 	 
-1. Install `rbenv` 
+1. Install `rbenv` and `ruby-build`
 
-	```zsh
+	```sh
 	git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+	git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build 
 	```
 
 1. Add `rbenv` init to shell environment  
 
-	**Note**  `.zprofile` **must** be used to make `rbenv` available to non-interative sessions.  
+	**Note**  `.zprofile` **must** be used to make `rbenv` available to non-interactive sessions.  
 	
-	```zsh
+	```sh
 	echo 'eval "$(~/.rbenv/bin/rbenv init - zsh)"' >> ~/.zprofile
 	```
 
@@ -37,25 +55,25 @@ todo
 
 	Check latest available versions: 
 	  
-	```zsh
+	```sh
 	rbenv install -l
 	```
 		
 	then:
 		
-	```zsh
+	```sh
 	rbenv install 3.0.5
 	```
 	
 1. Set Ruby 3.0.5 as global Ruby version 
 	
-	```zsh
+	```sh
 	rbenv global 3.0.5 
 	ruby -v           
 	```
 
 1. Install Ceedling  
 
-	```zsh
+	```sh
 	gem install ceedling
 	```

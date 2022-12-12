@@ -20,7 +20,7 @@
 	rbenv init
 	```
 
-	Place the suggested command in `.bash_profile` or `.zprofile`. This is required to use `rbenv` for non-interactive sessions.
+	Place the suggested command in `.bash_profile` or `.zprofile`. This is required when using `rbenv` for non-interactive sessions.
 
 
 ### macOS Install 

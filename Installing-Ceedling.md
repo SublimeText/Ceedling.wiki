@@ -1,4 +1,4 @@
-### Linux
+### Debian/Ubuntu Linux
 `rbenv` packages for debin and ubuntu are out-of-date. Recommended install is using `git`
 
 1. Install Ruby Build depends
@@ -22,8 +22,34 @@
 
 	Place the suggested command in `.bash_profile` or `.zprofile`. This is required when using `rbenv` for non-interactive sessions.
 
+1. Install ruby 3.0.x using `rbenv`
 
-### macOS Install 
+	Check latest available versions: 
+	  
+	```sh
+	rbenv install -l
+	```
+		
+	then:
+		
+	```sh
+	rbenv install 3.0.5
+	```
+	
+1. Set Ruby 3.0.5 as global Ruby version 
+	
+	```sh
+	rbenv global 3.0.5 
+	ruby -v           
+	```
+
+1. Install Ceedling  
+
+	```sh
+	gem install ceedling
+	```
+
+### macOS
 
 1. Install `Fix Mac Path` Sublime Text package  
 [`Fix Mac Path`](https://packagecontrol.io/packages/Fix%20Mac%20Path) sets Sublime Text `PATH` to the users shell path. This plugin allows Sublime Text to find non-system binaries on macOS.

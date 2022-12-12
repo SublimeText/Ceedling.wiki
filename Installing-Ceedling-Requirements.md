@@ -1,6 +1,4 @@
-These instructions reflect the setup used for testing Ceedling for Sublime Text.
-
-
+These instructions reflect the setup used for testing Ceedling for Sublime Text. 
 
 
 ### Debian/Ubuntu Linux

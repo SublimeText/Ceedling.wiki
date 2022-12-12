@@ -124,10 +124,10 @@ The primary difference is where the `rbenv` init code is added.
 The contents of ~/.bashrc and ~/zshrc are executed when the shell is run interactively.
 [Shells running scripts are non-interactive](https://tldp.org/LDP/abs/html/intandnonint.html) which prevents Sublime Text detecting configuration added to these files.
 
-The content of `~/.bash_profile` and `~./zhsrc` are executed at login are available to non-interactive shells. This makes any additions to the path available to Sublime Text.
+`~/.bash_profile` and `~./zprofile` are executed at login and are available to all shells. This makes any additions to the path available to Sublime Text.
 
-You'll need to log out and back in for changes to take effect.
-The common advice to `source` the file reloads for the current interactive shell. Sublime Text will not see the changes.
+You'll need to log out and back in for changes to "profile" files to take effect.
+Be aware that `source`ing the file reloads for the current interactive shell.
 
 To check the environment Sublime Text is running in open `View > Show Console`.
 

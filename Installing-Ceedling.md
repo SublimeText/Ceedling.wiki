@@ -1,5 +1,5 @@
 ### Debian/Ubuntu Linux
-`rbenv` packages for debin and ubuntu are out-of-date. Recommended install is using `git`
+`rbenv` packages for Debian and Ubuntu are out-of-date. Recommended install is using `git`
 
 1. Install Ruby Build depends
 	

@@ -1,9 +1,7 @@
 These instructions reflect the setup used for testing Ceedling for Sublime Text.
 
-For Linux and macOS the procedure roughly follows the [`rbenv`](https://github.com/rbenv/rbenv#basic-git-checkout) and [`ruby-build`](https://github.com/rbenv/ruby-build#clone-as-rbenv-plugin-using-git) git install instructions. 
 
-The primary deviation is that rbenv init code is placed in ~/.bash_profile or ~/.zprofile. 
-This change makes the PATH information available to Sublime Text.
+
 
 ### Debian/Ubuntu Linux
 `rbenv` packages for Debian and Ubuntu are out-of-date. Recommended install is using `git`
@@ -27,7 +25,13 @@ This change makes the PATH information available to Sublime Text.
 	rbenv init
 	```
 
-	Place the suggested command in `.bash_profile` or `.zprofile`. This is required when using `rbenv` for non-interactive sessions.
+	Place the suggested command in `.bash_profile` or `.zprofile` then
+
+	```sh
+	source ~/.bash_profile
+	## or
+	source ~/.zprofile
+	```
 
 1. Install ruby 3.0.x using `rbenv`
 
@@ -110,3 +114,28 @@ This change makes the PATH information available to Sublime Text.
 	```sh
 	gem install ceedling
 	```
+
+### Notes: Linux and macOS
+
+For Linux and macOS the procedure roughly follows the [`rbenv`](https://github.com/rbenv/rbenv#basic-git-checkout) and [`ruby-build`](https://github.com/rbenv/ruby-build#clone-as-rbenv-plugin-using-git) git install instructions.
+
+The primary difference is where the `rbenv` init code is added.
+
+The contents of ~/.bashrc and ~/zshrc are executed when the shell is run interactively.
+[Shells running scripts are non-interactive](https://tldp.org/LDP/abs/html/intandnonint.html) which prevents Sublime Text detecting configuration added to these files.
+
+The content of `~/.bash_profile` and `~./zhsrc` are executed at login are available to non-interactive shells. This makes any additions to the path available to Sublime Text.
+
+You'll need to log out and back in for changes to take effect.
+The common advice to `source` the file reloads for the current interactive shell. Sublime Text will not see the changes.
+
+To check the environment Sublime Text is running in open `View > Show Console`.
+
+In the bottom panel type:
+
+```sh
+import os
+os.environ
+```
+
+The `PATH` should contain `.rbenv/shims` and `.rbenv/bin` directories.
